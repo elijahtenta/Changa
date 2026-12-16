@@ -1,0 +1,40 @@
+# dependencies and build output
+node_modules/
+.expo/
+dist/
+web-build/
+.build/
+target/
+DerivedData/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# secrets and local settings: never commit these
+.env
+.env.*
+!.env.example
+*.local
+.token
+*.pem
+*.key
+*.p8
+*.p12
+
+# data kept on this computer
+.data/
+.scan-data/
+*.sqlite3
+*.db
+study.json
+
+# editor and system files
+.DS_Store
+*.log
+.vscode/
+expo-env.d.ts
+
+# test projects and audio made while testing
+logic-test/
